@@ -1,6 +1,9 @@
 # Application
 web/app/plugins/*
 !web/app/plugins/.gitkeep
+# Allow tracking custom plugin
+!web/app/plugins/company-free-shipping-banner/
+
 web/app/mu-plugins/*/
 web/app/themes/twentytwentyfive/
 web/app/upgrade
